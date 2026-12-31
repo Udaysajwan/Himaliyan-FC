@@ -1,0 +1,13 @@
+# Exclude non-public files and loose duplicates from Cloudflare Workers Static Assets
+.git
+.github
+.gitignore
+.assetsignore
+README.md
+node_modules
+*.md
+fri match win.jpeg
+logo and sponsor image.jpeg
+Monday to Friday sessions (1).mp4
+Monday to Friday sessions (2).mp4
+WhatsApp Image *.jpeg
