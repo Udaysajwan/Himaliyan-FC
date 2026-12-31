@@ -1,0 +1,89 @@
+{
+  "_instructions": "Update matches and collaborations here. Replace every [PLACEHOLDER] value with real details when ready. Do not invent scores or results.",
+  "lastUpdated": "[PLACEHOLDER: YYYY-MM-DD]",
+  "matches": [
+    {
+      "id": "match-01",
+      "sport": "football",
+      "competition": "[PLACEHOLDER: Tournament / League Name]",
+      "date": "[PLACEHOLDER: Date]",
+      "time": "[PLACEHOLDER: Kickoff Time]",
+      "opponent": "[PLACEHOLDER: Opponent Team]",
+      "venue": "[PLACEHOLDER: Ground / Stadium]",
+      "status": "upcoming",
+      "result": "[TBD — update after match]",
+      "notes": "[PLACEHOLDER: Optional match note]"
+    },
+    {
+      "id": "match-02",
+      "sport": "basketball",
+      "competition": "[PLACEHOLDER: Basketball Tournament / Friendly]",
+      "date": "[PLACEHOLDER: Date]",
+      "time": "[PLACEHOLDER: Tip-off Time]",
+      "opponent": "[PLACEHOLDER: Opponent Team]",
+      "venue": "[PLACEHOLDER: Court / Arena]",
+      "status": "upcoming",
+      "result": "[TBD — update after match]",
+      "notes": "[PLACEHOLDER: Optional match note]"
+    },
+    {
+      "id": "match-03",
+      "sport": "football",
+      "competition": "[PLACEHOLDER: Recent Tournament / Cup]",
+      "date": "[PLACEHOLDER: Date]",
+      "time": "[PLACEHOLDER: Time]",
+      "opponent": "[PLACEHOLDER: Opponent Team]",
+      "venue": "[PLACEHOLDER: Ground / Stadium]",
+      "status": "completed",
+      "result": "[TBD — enter official result]",
+      "notes": "[PLACEHOLDER: Optional highlight or report link]"
+    },
+    {
+      "id": "match-04",
+      "sport": "basketball",
+      "competition": "[PLACEHOLDER: Inter-Club Basketball Fixture]",
+      "date": "[PLACEHOLDER: Date]",
+      "time": "[PLACEHOLDER: Time]",
+      "opponent": "[PLACEHOLDER: Opponent Team]",
+      "venue": "[PLACEHOLDER: Court / Arena]",
+      "status": "completed",
+      "result": "[TBD — enter official result]",
+      "notes": "[PLACEHOLDER: Optional highlight or report link]"
+    }
+  ],
+  "collaborations": [
+    {
+      "id": "collab-kedling",
+      "name": "Kedling Freight",
+      "tier": "Official Club Sponsor",
+      "tagline": "Your Cargo, Our Priority — Reliable Logistics. Stronger Club.",
+      "description": "Proud official sponsor supporting Himalayan FC's football and basketball squads, kits, and community tournaments.",
+      "website": "https://kedlingfreight.com/",
+      "image": "assets/images/sponsor-banner.jpeg",
+      "featured": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "collab-02",
+      "name": "[PLACEHOLDER: Partner / Sponsor Name]",
+      "tier": "[PLACEHOLDER: Kit / Training / Community Partner]",
+      "tagline": "[PLACEHOLDER: Short partner tagline]",
+      "description": "[PLACEHOLDER: Add a brief description of this collaboration or sponsorship.]",
+      "website": "",
+      "image": "",
+      "featured": false,
+      "isPlaceholder": true
+    },
+    {
+      "id": "collab-03",
+      "name": "[PLACEHOLDER: Community / School Collaboration]",
+      "tier": "[PLACEHOLDER: Youth Clinic / Event Partner]",
+      "tagline": "[PLACEHOLDER: Short partner tagline]",
+      "description": "[PLACEHOLDER: Add details about joint camps, friendly tournaments, or local initiatives.]",
+      "website": "",
+      "image": "",
+      "featured": false,
+      "isPlaceholder": true
+    }
+  ]
+}
